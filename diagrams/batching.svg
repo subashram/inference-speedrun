@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 225" width="760" height="225" role="img" aria-label="One at a time, people queue in silence; in a batch, everyone starts almost at once." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="225" rx="8" fill="#ffffff"/>
+<rect x="90" y="13" width="13" height="13" rx="3" fill="#c9c9c9"/>
+<text x="109" y="24" font-size="13" fill="#5c5c5c" text-anchor="start">Waiting</text>
+<rect x="185" y="13" width="13" height="13" rx="3" fill="#f47230"/>
+<text x="204" y="24" font-size="13" fill="#5c5c5c" text-anchor="start">Getting an answer</text>
+<text x="90" y="56" font-size="14" fill="#191919" text-anchor="start" font-weight="600">One at a time</text>
+<text x="80" y="85" font-size="13" fill="#5c5c5c" text-anchor="end">Person 1</text>
+<rect x="90" y="70" width="64" height="20" rx="3" fill="#f47230"/>
+<text x="80" y="115" font-size="13" fill="#5c5c5c" text-anchor="end">Person 2</text>
+<rect x="90" y="100" width="64" height="20" rx="3" fill="#c9c9c9"/>
+<rect x="156" y="100" width="64" height="20" rx="3" fill="#f47230"/>
+<text x="80" y="145" font-size="13" fill="#5c5c5c" text-anchor="end">Person 3</text>
+<rect x="90" y="130" width="130" height="20" rx="3" fill="#c9c9c9"/>
+<rect x="222" y="130" width="64" height="20" rx="3" fill="#f47230"/>
+<text x="80" y="175" font-size="13" fill="#5c5c5c" text-anchor="end">Person 4</text>
+<rect x="90" y="160" width="196" height="20" rx="3" fill="#c9c9c9"/>
+<rect x="288" y="160" width="64" height="20" rx="3" fill="#f47230"/>
+<path d="M90 200H355" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<text x="355" y="217" font-size="13" fill="#5c5c5c" text-anchor="end">time</text>
+<text x="465" y="56" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Batched</text>
+<text x="455" y="85" font-size="13" fill="#5c5c5c" text-anchor="end">Person 1</text>
+<rect x="465" y="70" width="10" height="20" rx="3" fill="#c9c9c9"/>
+<rect x="477" y="70" width="88" height="20" rx="3" fill="#f47230"/>
+<text x="455" y="115" font-size="13" fill="#5c5c5c" text-anchor="end">Person 2</text>
+<rect x="465" y="100" width="10" height="20" rx="3" fill="#c9c9c9"/>
+<rect x="477" y="100" width="88" height="20" rx="3" fill="#f47230"/>
+<text x="455" y="145" font-size="13" fill="#5c5c5c" text-anchor="end">Person 3</text>
+<rect x="465" y="130" width="10" height="20" rx="3" fill="#c9c9c9"/>
+<rect x="477" y="130" width="88" height="20" rx="3" fill="#f47230"/>
+<text x="455" y="175" font-size="13" fill="#5c5c5c" text-anchor="end">Person 4</text>
+<rect x="465" y="160" width="10" height="20" rx="3" fill="#c9c9c9"/>
+<rect x="477" y="160" width="88" height="20" rx="3" fill="#f47230"/>
+<path d="M465 200H730" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<text x="730" y="217" font-size="13" fill="#5c5c5c" text-anchor="end">time</text>
+</svg>

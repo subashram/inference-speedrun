@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" role="img" aria-label="One 32-bit input to rope turns everything after it into 32-bit." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="270" rx="8" fill="#ffffff"/>
+<rect x="170" y="15" width="13" height="13" rx="3" fill="#257de0"/>
+<text x="189" y="26" font-size="13" fill="#5c5c5c" text-anchor="start">16-bit</text>
+<rect x="270" y="15" width="13" height="13" rx="3" fill="#f47230"/>
+<text x="289" y="26" font-size="13" fill="#5c5c5c" text-anchor="start">32-bit</text>
+<text x="20" y="112" font-size="14" fill="#191919" text-anchor="start" font-weight="600">The mistake</text>
+<rect x="170" y="85" width="110" height="44" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="225" y="103" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Norm</text>
+<text x="225" y="122" font-size="13" fill="#5c5c5c" text-anchor="middle">16-bit out</text>
+<rect x="315" y="85" width="110" height="44" rx="6" fill="#fde8dc" stroke="#f47230"/>
+<text x="370" y="103" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Rope</text>
+<text x="370" y="122" font-size="13" fill="#5c5c5c" text-anchor="middle">32-bit out</text>
+<path d="M280 107L312 107" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="460" y="85" width="110" height="44" rx="6" fill="#fde8dc" stroke="#f47230"/>
+<text x="515" y="103" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Attention</text>
+<text x="515" y="122" font-size="13" fill="#5c5c5c" text-anchor="middle">32-bit out</text>
+<path d="M425 107L457 107" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="605" y="85" width="110" height="44" rx="6" fill="#fde8dc" stroke="#f47230"/>
+<text x="660" y="103" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">MLP</text>
+<text x="660" y="122" font-size="13" fill="#5c5c5c" text-anchor="middle">32-bit out</text>
+<path d="M570 107L602 107" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<path d="M370 63V82" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<text x="380" y="71" font-size="13" fill="#5c5c5c" text-anchor="start">angles, still in 32-bit</text>
+<text x="20" y="232" font-size="14" fill="#191919" text-anchor="start" font-weight="600">The fix</text>
+<rect x="170" y="205" width="110" height="44" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="225" y="223" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Norm</text>
+<text x="225" y="242" font-size="13" fill="#5c5c5c" text-anchor="middle">16-bit out</text>
+<rect x="315" y="205" width="110" height="44" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="370" y="223" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Rope</text>
+<text x="370" y="242" font-size="13" fill="#5c5c5c" text-anchor="middle">16-bit out</text>
+<path d="M280 227L312 227" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="460" y="205" width="110" height="44" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="515" y="223" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Attention</text>
+<text x="515" y="242" font-size="13" fill="#5c5c5c" text-anchor="middle">16-bit out</text>
+<path d="M425 227L457 227" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="605" y="205" width="110" height="44" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="660" y="223" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">MLP</text>
+<text x="660" y="242" font-size="13" fill="#5c5c5c" text-anchor="middle">16-bit out</text>
+<path d="M570 227L602 227" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<path d="M370 183V202" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<text x="380" y="191" font-size="13" fill="#5c5c5c" text-anchor="start">angles converted to 16-bit first</text>
+</svg>

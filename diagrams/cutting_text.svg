@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 205" width="760" height="205" role="img" aria-label="Text is cut into tiles called tokens, and each kind of tile has its own number." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="205" rx="8" fill="#ffffff"/>
+<text x="30" y="34" font-size="18" fill="#191919" text-anchor="start" font-weight="600">The capital of France is</text>
+<rect x="30" y="62" width="57" height="38" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="58.5" y="86" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">The</text>
+<text x="58.5" y="118" font-size="13" fill="#5c5c5c" text-anchor="middle">785</text>
+<rect x="95" y="62" width="102" height="38" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="146" y="86" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">␣capital</text>
+<text x="146" y="118" font-size="13" fill="#5c5c5c" text-anchor="middle">6722</text>
+<rect x="205" y="62" width="57" height="38" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="233.5" y="86" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">␣of</text>
+<text x="233.5" y="118" font-size="13" fill="#5c5c5c" text-anchor="middle">315</text>
+<rect x="270" y="62" width="93" height="38" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="316.5" y="86" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">␣France</text>
+<text x="316.5" y="118" font-size="13" fill="#5c5c5c" text-anchor="middle">9625</text>
+<rect x="371" y="62" width="57" height="38" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="399.5" y="86" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">␣is</text>
+<text x="399.5" y="118" font-size="13" fill="#5c5c5c" text-anchor="middle">374</text>
+<path d="M44 42V58" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<text x="30" y="146" font-size="13" fill="#5c5c5c" text-anchor="start">Common words are one tile.</text>
+<text x="30" y="164" font-size="13" fill="#5c5c5c" text-anchor="start">The mark ␣ is a space: it belongs</text>
+<text x="30" y="182" font-size="13" fill="#5c5c5c" text-anchor="start">to the word after it.</text>
+<text x="490" y="34" font-size="18" fill="#191919" text-anchor="start" font-weight="600">unbelievable</text>
+<path d="M504 42V58" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="490" y="62" width="46" height="38" rx="6" fill="#fde8dc" stroke="#f47230"/>
+<text x="513" y="86" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">un</text>
+<rect x="544" y="62" width="73" height="38" rx="6" fill="#fde8dc" stroke="#f47230"/>
+<text x="580.5" y="86" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">belie</text>
+<rect x="625" y="62" width="73" height="38" rx="6" fill="#fde8dc" stroke="#f47230"/>
+<text x="661.5" y="86" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">vable</text>
+<text x="490" y="146" font-size="13" fill="#5c5c5c" text-anchor="start">Rarer words are cut into pieces.</text>
+</svg>

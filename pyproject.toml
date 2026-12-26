@@ -1,0 +1,21 @@
+[project]
+name = "inference-speedrun"
+version = "0.1.0"
+description = "Learn LLM inference by making a tiny Qwen3 engine faster, one measured change at a time."
+requires-python = ">=3.11"
+dependencies = [
+    "coremltools>=9.0",
+    "mlx>=0.30",
+    "numpy",
+    "tokenizers",
+]
+
+[dependency-groups]
+dev = ["mlx-lm", "pytest", "huggingface-hub"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

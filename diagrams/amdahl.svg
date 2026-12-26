@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" width="760" height="170" role="img" aria-label="Removing a part that takes 10% of the time gives 1.11x; removing half gives 2x." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="170" rx="8" fill="#ffffff"/>
+<rect x="200" y="15" width="13" height="13" rx="3" fill="#257de0"/>
+<text x="219" y="26" font-size="13" fill="#5c5c5c" text-anchor="start">Time that’s left</text>
+<rect x="350" y="15" width="13" height="13" rx="3" fill="#c9c9c9"/>
+<text x="369" y="26" font-size="13" fill="#5c5c5c" text-anchor="start">Removed completely</text>
+<text x="188" y="60" font-size="14" fill="#191919" text-anchor="end">Before</text>
+<rect x="200" y="44" width="400" height="22" rx="3" fill="#257de0"/>
+<text x="612" y="60" font-size="14" fill="#191919" text-anchor="start" font-weight="600">100%</text>
+<text x="188" y="100" font-size="14" fill="#191919" text-anchor="end">Remove a 10% part</text>
+<rect x="200" y="84" width="358" height="22" rx="3" fill="#257de0"/>
+<rect x="560" y="84" width="40" height="22" rx="3" fill="#c9c9c9"/>
+<text x="612" y="100" font-size="14" fill="#191919" text-anchor="start" font-weight="600">1.11x faster</text>
+<text x="188" y="140" font-size="14" fill="#191919" text-anchor="end">Remove a 50% part</text>
+<rect x="200" y="124" width="198" height="22" rx="3" fill="#257de0"/>
+<rect x="400" y="124" width="200" height="22" rx="3" fill="#c9c9c9"/>
+<text x="612" y="140" font-size="14" fill="#191919" text-anchor="start" font-weight="600">2.00x faster</text>
+</svg>

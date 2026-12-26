@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" aria-label="Walking has no check-in, so it wins a short trip; the plane wins a long one, like the CPU and GPU." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="240" rx="8" fill="#ffffff"/>
+<rect x="210" y="13" width="13" height="13" rx="3" fill="#c9c9c9"/>
+<text x="229" y="24" font-size="13" fill="#5c5c5c" text-anchor="start">Getting started (overhead)</text>
+<rect x="410" y="13" width="13" height="13" rx="3" fill="#257de0"/>
+<text x="429" y="24" font-size="13" fill="#5c5c5c" text-anchor="start">Travelling (math)</text>
+<text x="20" y="70" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Across the street</text>
+<text x="20" y="89" font-size="13" fill="#5c5c5c" text-anchor="start">a tiny job</text>
+<text x="248" y="63" font-size="14" fill="#191919" text-anchor="end">On foot (CPU)</text>
+<rect x="258" y="48" width="4" height="20" rx="3" fill="#c9c9c9"/>
+<rect x="264" y="48" width="6" height="20" rx="3" fill="#257de0"/>
+<g transform="translate(286 69) scale(0.75)" fill="#191919"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<text x="300" y="63" font-size="14" fill="#191919" text-anchor="start" font-weight="600">gets there first</text>
+<text x="248" y="99" font-size="14" fill="#191919" text-anchor="end">By plane (GPU)</text>
+<rect x="258" y="84" width="90" height="20" rx="3" fill="#c9c9c9"/>
+<rect x="350" y="84" width="2" height="20" rx="3" fill="#257de0"/>
+<path transform="translate(362 85)" fill="#191919" d="M0 7L3 7L6 10L12 10L8 1L11 1L18 10L25 10Q29 11.5 25 13L18 13L11 22L8 22L12 13L4 13z"/>
+<text x="20" y="162" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Across the world</text>
+<text x="20" y="181" font-size="13" fill="#5c5c5c" text-anchor="start">a huge job</text>
+<text x="248" y="155" font-size="14" fill="#191919" text-anchor="end">On foot (CPU)</text>
+<rect x="258" y="140" width="4" height="20" rx="3" fill="#c9c9c9"/>
+<rect x="264" y="140" width="450" height="20" rx="3" fill="#257de0"/>
+<g transform="translate(730 161) scale(0.75)" fill="#191919"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<text x="248" y="191" font-size="14" fill="#191919" text-anchor="end">By plane (GPU)</text>
+<rect x="258" y="176" width="90" height="20" rx="3" fill="#c9c9c9"/>
+<rect x="350" y="176" width="20" height="20" rx="3" fill="#257de0"/>
+<path transform="translate(380 177)" fill="#191919" d="M0 7L3 7L6 10L12 10L8 1L11 1L18 10L25 10Q29 11.5 25 13L18 13L11 22L8 22L12 13L4 13z"/>
+<text x="414" y="191" font-size="14" fill="#191919" text-anchor="start" font-weight="600">gets there first</text>
+<text x="258" y="228" font-size="13" fill="#5c5c5c" text-anchor="start">Not to scale.</text>
+</svg>

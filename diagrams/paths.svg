@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" aria-label="Everyone starts with two lessons, then picks Build, Tune or Operate." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="250" rx="8" fill="#ffffff"/>
+<rect x="20" y="95" width="150" height="60" rx="6" fill="#fde8dc" stroke="#f47230"/>
+<text x="95" y="121" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Start here</text>
+<text x="95" y="140" font-size="13" fill="#5c5c5c" text-anchor="middle">2 lessons</text>
+<path d="M170 125H190V50H212" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="215" y="20" width="135" height="60" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="282.5" y="46" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Build</text>
+<text x="282.5" y="65" font-size="13" fill="#5c5c5c" text-anchor="middle">Write GPU code</text>
+<path d="M352 50L369 50" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="372" y="30" width="104" height="40" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="424" y="55" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Layers track</text>
+<path d="M478 50L495 50" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="498" y="30" width="104" height="40" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="550" y="55" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">3 lessons</text>
+<path d="M604 50L621 50" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="624" y="30" width="126" height="40" rx="6" fill="#d8f4ed" stroke="#00b894"/>
+<text x="687" y="55" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Your own kernel</text>
+<path d="M170 125H212" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="215" y="95" width="135" height="60" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="282.5" y="121" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Tune</text>
+<text x="282.5" y="140" font-size="13" fill="#5c5c5c" text-anchor="middle">Make it faster</text>
+<path d="M352 125L369 125" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="372" y="105" width="104" height="40" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="424" y="130" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">4 lessons</text>
+<path d="M478 125L495 125" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="498" y="105" width="104" height="40" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="550" y="130" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">The speedrun</text>
+<path d="M604 125L621 125" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="624" y="105" width="126" height="40" rx="6" fill="#d8f4ed" stroke="#00b894"/>
+<text x="687" y="130" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Your own record</text>
+<path d="M170 125H190V200H212" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="215" y="170" width="135" height="60" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="282.5" y="196" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Operate</text>
+<text x="282.5" y="215" font-size="13" fill="#5c5c5c" text-anchor="middle">Serve people</text>
+<path d="M352 200L369 200" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="372" y="180" width="104" height="40" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="424" y="205" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">7 lessons</text>
+<path d="M478 200L495 200" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="498" y="180" width="104" height="40" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="550" y="205" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Final exercise</text>
+<path d="M604 200L621 200" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="624" y="180" width="126" height="40" rx="6" fill="#d8f4ed" stroke="#00b894"/>
+<text x="687" y="205" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Your own runbook</text>
+</svg>

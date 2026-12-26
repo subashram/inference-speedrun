@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" width="760" height="170" role="img" aria-label="The first wait is silence while the prompt is read; the second is the gap between words." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="170" rx="8" fill="#ffffff"/>
+<text x="30" y="30" font-size="14" fill="#191919" text-anchor="start" font-weight="600">You press Enter</text>
+<path d="M31 38V52" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<rect x="30" y="56" width="260" height="30" rx="3" fill="#257de0"/>
+<text x="160" y="76" font-size="14" fill="#ffffff" text-anchor="middle">Reading the prompt</text>
+<rect x="294" y="56" width="24" height="30" rx="3" fill="#f47230"/>
+<rect x="334" y="56" width="24" height="30" rx="3" fill="#f47230"/>
+<rect x="374" y="56" width="24" height="30" rx="3" fill="#f47230"/>
+<rect x="414" y="56" width="24" height="30" rx="3" fill="#f47230"/>
+<rect x="454" y="56" width="24" height="30" rx="3" fill="#f47230"/>
+<rect x="494" y="56" width="24" height="30" rx="3" fill="#f47230"/>
+<rect x="534" y="56" width="24" height="30" rx="3" fill="#f47230"/>
+<rect x="574" y="56" width="24" height="30" rx="3" fill="#f47230"/>
+<rect x="614" y="56" width="24" height="30" rx="3" fill="#f47230"/>
+<rect x="654" y="56" width="24" height="30" rx="3" fill="#f47230"/>
+<rect x="694" y="56" width="24" height="30" rx="3" fill="#f47230"/>
+<text x="294" y="30" font-size="14" fill="#191919" text-anchor="start" font-weight="600">The first word appears</text>
+<path d="M295 38V52" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<path d="M30 100V106H288V100" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="159" y="123" font-size="13" fill="#5c5c5c" text-anchor="middle">First word: silence</text>
+<path d="M294 100V106H718V100" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="506" y="123" font-size="13" fill="#5c5c5c" text-anchor="middle">Writing speed: how fast the rest arrives</text>
+<text x="30" y="158" font-size="13" fill="#5c5c5c" text-anchor="start">A longer prompt stretches the blue part. A bigger model or a crowd stretches both.</text>
+</svg>

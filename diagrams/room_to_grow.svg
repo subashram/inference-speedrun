@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 225" width="760" height="225" role="img" aria-label="Growing the cache copies every old token each time; leaving room means only writing the new one." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="225" rx="8" fill="#ffffff"/>
+<rect x="100" y="13" width="13" height="13" rx="3" fill="#f47230"/>
+<text x="119" y="24" font-size="13" fill="#5c5c5c" text-anchor="start">Copied again</text>
+<rect x="225" y="13" width="13" height="13" rx="3" fill="#257de0"/>
+<text x="244" y="24" font-size="13" fill="#5c5c5c" text-anchor="start">New</text>
+<rect x="295" y="13" width="13" height="13" rx="3" fill="#00b894"/>
+<text x="314" y="24" font-size="13" fill="#5c5c5c" text-anchor="start">Left alone</text>
+<rect x="400" y="13" width="13" height="13" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<text x="419" y="24" font-size="13" fill="#5c5c5c" text-anchor="start">Empty, ready to use</text>
+<text x="90" y="56" font-size="14" fill="#191919" text-anchor="start" font-weight="600">A new array every time</text>
+<text x="78" y="86" font-size="13" fill="#5c5c5c" text-anchor="end">Word 1</text>
+<rect x="90" y="70" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="114" y="70" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="138" y="70" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="162" y="70" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="186" y="70" width="22" height="22" rx="3" fill="#257de0"/>
+<text x="78" y="118" font-size="13" fill="#5c5c5c" text-anchor="end">Word 2</text>
+<rect x="90" y="102" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="114" y="102" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="138" y="102" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="162" y="102" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="186" y="102" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="210" y="102" width="22" height="22" rx="3" fill="#257de0"/>
+<text x="78" y="150" font-size="13" fill="#5c5c5c" text-anchor="end">Word 3</text>
+<rect x="90" y="134" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="114" y="134" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="138" y="134" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="162" y="134" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="186" y="134" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="210" y="134" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="234" y="134" width="22" height="22" rx="3" fill="#257de0"/>
+<text x="78" y="182" font-size="13" fill="#5c5c5c" text-anchor="end">Word 4</text>
+<rect x="90" y="166" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="114" y="166" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="138" y="166" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="162" y="166" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="186" y="166" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="210" y="166" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="234" y="166" width="22" height="22" rx="3" fill="#f47230"/>
+<rect x="258" y="166" width="22" height="22" rx="3" fill="#257de0"/>
+<text x="465" y="56" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Leave room</text>
+<text x="453" y="86" font-size="13" fill="#5c5c5c" text-anchor="end">Word 1</text>
+<rect x="465" y="70" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="489" y="70" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="513" y="70" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="537" y="70" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="561" y="70" width="22" height="22" rx="3" fill="#257de0"/>
+<rect x="585" y="70" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<rect x="609" y="70" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<rect x="633" y="70" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<rect x="657" y="70" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<rect x="681" y="70" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<text x="453" y="118" font-size="13" fill="#5c5c5c" text-anchor="end">Word 2</text>
+<rect x="465" y="102" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="489" y="102" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="513" y="102" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="537" y="102" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="561" y="102" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="585" y="102" width="22" height="22" rx="3" fill="#257de0"/>
+<rect x="609" y="102" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<rect x="633" y="102" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<rect x="657" y="102" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<rect x="681" y="102" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<text x="453" y="150" font-size="13" fill="#5c5c5c" text-anchor="end">Word 3</text>
+<rect x="465" y="134" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="489" y="134" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="513" y="134" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="537" y="134" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="561" y="134" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="585" y="134" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="609" y="134" width="22" height="22" rx="3" fill="#257de0"/>
+<rect x="633" y="134" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<rect x="657" y="134" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<rect x="681" y="134" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<text x="453" y="182" font-size="13" fill="#5c5c5c" text-anchor="end">Word 4</text>
+<rect x="465" y="166" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="489" y="166" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="513" y="166" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="537" y="166" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="561" y="166" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="585" y="166" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="609" y="166" width="22" height="22" rx="3" fill="#00b894"/>
+<rect x="633" y="166" width="22" height="22" rx="3" fill="#257de0"/>
+<rect x="657" y="166" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<rect x="681" y="166" width="22" height="22" rx="3" fill="#ffffff" stroke="#c9c9c9"/>
+<text x="380" y="214" font-size="13" fill="#5c5c5c" text-anchor="middle">With a 2,090-token document, that’s about half a gigabyte copied for every word.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 235" width="760" height="235" role="img" aria-label="A layer adds the results of attention and the MLP to the vector as it passes through." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="235" rx="8" fill="#ffffff"/>
+<text x="20" y="30" font-size="14" fill="#191919" text-anchor="start" font-weight="600">The token’s vector</text>
+<path d="M20 60H338" fill="none" stroke="#257de0" stroke-width="3"/>
+<path d="M362 60H668" fill="none" stroke="#257de0" stroke-width="3"/>
+<path d="M692 60H738" fill="none" stroke="#257de0" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M70 60V127" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="40" y="130" width="80" height="44" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="80" y="157" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Norm</text>
+<path d="M120 152L157 152" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="160" y="130" width="130" height="44" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="225" y="157" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Attention</text>
+<path d="M290 152H350V75" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<circle cx="350" cy="60" r="12" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+<text x="350" y="65" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">+</text>
+<text x="225" y="196" font-size="13" fill="#5c5c5c" text-anchor="middle">collects from earlier tokens</text>
+<path d="M400 60V127" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="370" y="130" width="80" height="44" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="410" y="157" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Norm</text>
+<path d="M450 152L487 152" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<rect x="490" y="130" width="130" height="44" rx="6" fill="#e3effc" stroke="#257de0"/>
+<text x="555" y="157" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">MLP</text>
+<path d="M620 152H680V75" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<circle cx="680" cy="60" r="12" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+<text x="680" y="65" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">+</text>
+<text x="555" y="196" font-size="13" fill="#5c5c5c" text-anchor="middle">works on each token alone</text>
+<text x="740" y="40" font-size="13" fill="#5c5c5c" text-anchor="end">to the next layer</text>
+<text x="380" y="224" font-size="13" fill="#5c5c5c" text-anchor="middle">Each part adds to the vector. Nothing is replaced.</text>
+</svg>

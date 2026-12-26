@@ -1,0 +1,31 @@
+name: Course checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  source:
+    name: Course source checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check release files and Python syntax
+        run: |
+          if [ -n "$(git ls-files -- 'drafts/**' 'models/**' '.venv/**')" ]; then
+            echo "Keep drafts, downloaded models, and virtual environments out of Git."
+            exit 1
+          fi
+          git ls-files -z -- '*.py' | xargs -0 python3 -m py_compile
+      - name: Verify generated diagrams
+        run: |
+          python3 -m diagrams.draw
+          test -z "$(git status --porcelain -- diagrams/)"

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" role="img" aria-label="Eight steps take the benchmark from 6.77 to 0.23 seconds." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="310" rx="8" fill="#ffffff"/>
+<text x="220" y="24" font-size="13" fill="#5c5c5c" text-anchor="start">Seconds for both jobs. Shorter is better.</text>
+<text x="208" y="53" font-size="14" fill="#191919" text-anchor="end">Baseline</text>
+<rect x="220" y="38" width="447.071" height="20" rx="3" fill="#257de0"/>
+<text x="675.071" y="53" font-size="14" fill="#191919" text-anchor="start" font-weight="600">6.77 s</text>
+<text x="208" y="87" font-size="14" fill="#191919" text-anchor="end">Score only the last position</text>
+<rect x="220" y="72" width="391.979" height="20" rx="3" fill="#257de0"/>
+<text x="619.979" y="87" font-size="14" fill="#191919" text-anchor="start" font-weight="600">5.94 s</text>
+<text x="208" y="121" font-size="14" fill="#191919" text-anchor="end">KV cache</text>
+<rect x="220" y="106" width="60.5302" height="20" rx="3" fill="#257de0"/>
+<text x="288.53" y="121" font-size="14" fill="#191919" text-anchor="start" font-weight="600">0.92 s</text>
+<text x="208" y="155" font-size="14" fill="#191919" text-anchor="end">Fast attention</text>
+<rect x="220" y="140" width="49.1549" height="20" rx="3" fill="#257de0"/>
+<text x="277.155" y="155" font-size="14" fill="#191919" text-anchor="start" font-weight="600">0.74 s</text>
+<text x="208" y="189" font-size="14" fill="#191919" text-anchor="end">Fast norm and rope</text>
+<rect x="220" y="174" width="37.5646" height="20" rx="3" fill="#257de0"/>
+<text x="265.565" y="189" font-size="14" fill="#191919" text-anchor="start" font-weight="600">0.57 s</text>
+<text x="208" y="223" font-size="14" fill="#191919" text-anchor="end">Never wait</text>
+<rect x="220" y="208" width="38.2469" height="20" rx="3" fill="#257de0"/>
+<text x="266.247" y="223" font-size="14" fill="#191919" text-anchor="start" font-weight="600">0.58 s</text>
+<text x="208" y="257" font-size="14" fill="#191919" text-anchor="end">Room to grow</text>
+<rect x="220" y="242" width="31.9943" height="20" rx="3" fill="#257de0"/>
+<text x="259.994" y="257" font-size="14" fill="#191919" text-anchor="start" font-weight="600">0.48 s</text>
+<text x="208" y="291" font-size="14" fill="#191919" text-anchor="end">16-bit weights</text>
+<rect x="220" y="276" width="14.8978" height="20" rx="3" fill="#257de0"/>
+<text x="242.898" y="291" font-size="14" fill="#191919" text-anchor="start" font-weight="600">0.23 s</text>
+</svg>

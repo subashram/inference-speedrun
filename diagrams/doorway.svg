@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" aria-label="Every weight must pass through memory&#x27;s doorway for each word, so smaller weights get through sooner." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="250" rx="8" fill="#ffffff"/>
+<text x="30" y="26" font-size="13" fill="#5c5c5c" text-anchor="start">To write one word, all the weights have to come through the door.</text>
+<text x="30" y="74" font-size="14" fill="#191919" text-anchor="start" font-weight="600">32-bit weights</text>
+<text x="30" y="93" font-size="13" fill="#5c5c5c" text-anchor="start">2.38 GB</text>
+<rect x="393" y="74" width="40" height="40" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="348" y="74" width="40" height="40" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="303" y="74" width="40" height="40" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="258" y="74" width="40" height="40" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="213" y="74" width="40" height="40" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="168" y="74" width="40" height="40" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="442" y="38" width="12" height="32" rx="0" fill="#5c5c5c"/>
+<path d="M150 115H494" fill="none" stroke="#5c5c5c" stroke-width="2"/>
+<path d="M460 94L494 94" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<text x="510" y="92" font-size="14" fill="#191919" text-anchor="start" font-weight="600">at most 243 words a second</text>
+<text x="510" y="110" font-size="13" fill="#5c5c5c" text-anchor="start">tokens, to be exact</text>
+<text x="30" y="172" font-size="14" fill="#191919" text-anchor="start" font-weight="600">8-bit weights</text>
+<text x="30" y="191" font-size="13" fill="#5c5c5c" text-anchor="start">0.63 GB</text>
+<rect x="412.4" y="191.4" width="20.6" height="20.6" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="386.8" y="191.4" width="20.6" height="20.6" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="361.2" y="191.4" width="20.6" height="20.6" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="335.6" y="191.4" width="20.6" height="20.6" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="310" y="191.4" width="20.6" height="20.6" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="284.4" y="191.4" width="20.6" height="20.6" rx="2" fill="#fde8dc" stroke="#f47230"/>
+<rect x="442" y="136" width="12" height="32" rx="0" fill="#5c5c5c"/>
+<path d="M150 213H494" fill="none" stroke="#5c5c5c" stroke-width="2"/>
+<path d="M460 192L494 192" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<text x="510" y="190" font-size="14" fill="#191919" text-anchor="start" font-weight="600">at most 916 words a second</text>
+<text x="510" y="208" font-size="13" fill="#5c5c5c" text-anchor="start">tokens, to be exact</text>
+<text x="448" y="238" font-size="13" fill="#5c5c5c" text-anchor="middle">The door: 580 GB a second</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 225" width="760" height="225" role="img" aria-label="The word it gives 88% of its attention to cat, and cannot see the words after it." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="225" rx="8" fill="#ffffff"/>
+<path d="M485 128C485 -12 65 -12 65 128" fill="none" stroke="#c9c9c9" stroke-width="1.5"/>
+<path d="M485 128C485 18 170 18 170 128" fill="none" stroke="#f47230" stroke-width="11"/>
+<path d="M485 128C485 48 275 48 275 128" fill="none" stroke="#c9c9c9" stroke-width="1.5"/>
+<path d="M485 128C485 78 380 78 380 128" fill="none" stroke="#c9c9c9" stroke-width="1.5"/>
+<rect x="23" y="130" width="84" height="36" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="65" y="153" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">The</text>
+<text x="65" y="188" font-size="14" fill="#191919" text-anchor="middle">3%</text>
+<rect x="128" y="130" width="84" height="36" rx="6" fill="#fde8dc" stroke="#f47230"/>
+<text x="170" y="153" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">cat</text>
+<text x="170" y="188" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">88%</text>
+<rect x="233" y="130" width="84" height="36" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="275" y="153" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">slept</text>
+<text x="275" y="188" font-size="14" fill="#191919" text-anchor="middle">6%</text>
+<rect x="338" y="130" width="84" height="36" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="380" y="153" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">because</text>
+<text x="380" y="188" font-size="14" fill="#191919" text-anchor="middle">1%</text>
+<rect x="443" y="130" width="84" height="36" rx="6" fill="#fde8dc" stroke="#f47230"/>
+<text x="485" y="153" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">it</text>
+<text x="485" y="188" font-size="14" fill="#191919" text-anchor="middle">2%</text>
+<rect x="548" y="130" width="84" height="36" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="590" y="153" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">was</text>
+<text x="590" y="188" font-size="14" fill="#5c5c5c" text-anchor="middle">can’t see</text>
+<rect x="653" y="130" width="84" height="36" rx="6" fill="#f1f1f1" stroke="#8a8a8a"/>
+<text x="695" y="153" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">tired</text>
+<text x="695" y="188" font-size="14" fill="#5c5c5c" text-anchor="middle">can’t see</text>
+<text x="380" y="214" font-size="13" fill="#5c5c5c" text-anchor="middle">Where “it” looks. The percentages add up to 100.</text>
+</svg>

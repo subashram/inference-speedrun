@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 218" width="760" height="218" role="img" aria-label="Without a cache you reread the whole book to write each word; a bookmark and notes let you carry on." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="218" rx="8" fill="#ffffff"/>
+<text x="30" y="30" font-size="14" fill="#191919" text-anchor="start" font-weight="600">No cache</text>
+<rect x="30" y="46" width="70" height="92" rx="4" fill="#f1f1f1" stroke="#8a8a8a"/>
+<rect x="40" y="58" width="50" height="5" rx="2" fill="#257de0"/>
+<rect x="40" y="71" width="50" height="5" rx="2" fill="#257de0"/>
+<rect x="40" y="84" width="50" height="5" rx="2" fill="#257de0"/>
+<rect x="40" y="97" width="50" height="5" rx="2" fill="#257de0"/>
+<rect x="40" y="110" width="50" height="5" rx="2" fill="#257de0"/>
+<rect x="40" y="123" width="50" height="5" rx="2" fill="#257de0"/>
+<rect x="102" y="46" width="70" height="92" rx="4" fill="#f1f1f1" stroke="#8a8a8a"/>
+<rect x="112" y="58" width="50" height="5" rx="2" fill="#257de0"/>
+<rect x="112" y="71" width="50" height="5" rx="2" fill="#257de0"/>
+<rect x="112" y="84" width="50" height="5" rx="2" fill="#257de0"/>
+<rect x="112" y="97" width="50" height="5" rx="2" fill="#257de0"/>
+<rect x="112" y="110" width="50" height="5" rx="2" fill="#257de0"/>
+<rect x="112" y="123" width="32" height="5" rx="2" fill="#257de0"/>
+<path d="M138 142C138 164 60 164 60 142" fill="none" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#tip)"/>
+<text x="188" y="84" font-size="13" fill="#5c5c5c" text-anchor="start">Back to page 1</text>
+<text x="188" y="102" font-size="13" fill="#5c5c5c" text-anchor="start">for every word</text>
+<text x="30" y="184" font-size="13" fill="#191919" text-anchor="start">“Next word? Let me read the</text>
+<text x="30" y="202" font-size="13" fill="#191919" text-anchor="start">whole book again first.”</text>
+<text x="410" y="30" font-size="14" fill="#191919" text-anchor="start" font-weight="600">With a cache</text>
+<rect x="410" y="46" width="70" height="92" rx="4" fill="#f1f1f1" stroke="#8a8a8a"/>
+<rect x="420" y="58" width="50" height="5" rx="2" fill="#c9c9c9"/>
+<rect x="420" y="71" width="50" height="5" rx="2" fill="#c9c9c9"/>
+<rect x="420" y="84" width="50" height="5" rx="2" fill="#c9c9c9"/>
+<rect x="420" y="97" width="50" height="5" rx="2" fill="#c9c9c9"/>
+<rect x="420" y="110" width="50" height="5" rx="2" fill="#c9c9c9"/>
+<rect x="420" y="123" width="50" height="5" rx="2" fill="#c9c9c9"/>
+<rect x="482" y="46" width="70" height="92" rx="4" fill="#f1f1f1" stroke="#8a8a8a"/>
+<rect x="492" y="58" width="50" height="5" rx="2" fill="#c9c9c9"/>
+<rect x="492" y="71" width="50" height="5" rx="2" fill="#c9c9c9"/>
+<rect x="492" y="84" width="50" height="5" rx="2" fill="#c9c9c9"/>
+<rect x="492" y="97" width="50" height="5" rx="2" fill="#c9c9c9"/>
+<rect x="492" y="110" width="50" height="5" rx="2" fill="#c9c9c9"/>
+<rect x="492" y="123" width="32" height="5" rx="2" fill="#257de0"/>
+<rect x="548" y="50" width="34" height="22" rx="2" fill="#00b894"/>
+<rect x="548" y="78" width="34" height="22" rx="2" fill="#00b894"/>
+<rect x="548" y="106" width="34" height="22" rx="2" fill="#00b894"/>
+<text x="592" y="84" font-size="13" fill="#5c5c5c" text-anchor="start">Notes on every</text>
+<text x="592" y="102" font-size="13" fill="#5c5c5c" text-anchor="start">word so far</text>
+<text x="410" y="184" font-size="13" fill="#191919" text-anchor="start">“Next word? I have my notes,</text>
+<text x="410" y="202" font-size="13" fill="#191919" text-anchor="start">so I only read the last one.”</text>
+</svg>

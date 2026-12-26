@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 235" width="760" height="235" role="img" aria-label="Small bites of a long prompt pause everyone briefly; one giant bite freezes them for seconds." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="235" rx="8" fill="#ffffff"/>
+<rect x="170" y="13" width="13" height="13" rx="3" fill="#257de0"/>
+<text x="189" y="24" font-size="13" fill="#5c5c5c" text-anchor="start">Reading the book</text>
+<rect x="315" y="13" width="13" height="13" rx="3" fill="#f47230"/>
+<text x="334" y="24" font-size="13" fill="#5c5c5c" text-anchor="start">A token for everyone chatting</text>
+<text x="158" y="75" font-size="14" fill="#191919" text-anchor="end">256 tokens</text>
+<rect x="170" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="182" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="198" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="210" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="226" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="238" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="254" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="266" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="282" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="294" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="310" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="322" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="338" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="350" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="366" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="378" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="394" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="406" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="422" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="434" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="450" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="462" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="478" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="490" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="506" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="518" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="534" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="546" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="562" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="574" y="58" width="14" height="24" rx="3" fill="#257de0"/>
+<rect x="590" y="58" width="10" height="24" rx="3" fill="#f47230"/>
+<text x="740" y="75" font-size="14" fill="#191919" text-anchor="end" font-weight="600">0.24 s</text>
+<text x="158" y="125" font-size="14" fill="#191919" text-anchor="end">2,048 tokens</text>
+<rect x="170" y="108" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="182" y="108" width="46" height="24" rx="3" fill="#257de0"/>
+<rect x="230" y="108" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="242" y="108" width="46" height="24" rx="3" fill="#257de0"/>
+<rect x="290" y="108" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="302" y="108" width="46" height="24" rx="3" fill="#257de0"/>
+<rect x="350" y="108" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="362" y="108" width="46" height="24" rx="3" fill="#257de0"/>
+<rect x="410" y="108" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="422" y="108" width="46" height="24" rx="3" fill="#257de0"/>
+<rect x="470" y="108" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="482" y="108" width="46" height="24" rx="3" fill="#257de0"/>
+<rect x="530" y="108" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="542" y="108" width="46" height="24" rx="3" fill="#257de0"/>
+<rect x="590" y="108" width="10" height="24" rx="3" fill="#f47230"/>
+<text x="740" y="125" font-size="14" fill="#191919" text-anchor="end" font-weight="600">0.51 s</text>
+<text x="158" y="175" font-size="14" fill="#191919" text-anchor="end">16,384 tokens</text>
+<rect x="170" y="158" width="10" height="24" rx="3" fill="#f47230"/>
+<rect x="182" y="158" width="390" height="24" rx="3" fill="#257de0"/>
+<rect x="574" y="158" width="10" height="24" rx="3" fill="#f47230"/>
+<text x="740" y="175" font-size="14" fill="#191919" text-anchor="end" font-weight="600">3.71 s</text>
+<text x="158" y="44" font-size="13" fill="#5c5c5c" text-anchor="end">Size of each bite</text>
+<text x="740" y="44" font-size="13" fill="#5c5c5c" text-anchor="end">Longest freeze</text>
+<text x="170" y="222" font-size="13" fill="#5c5c5c" text-anchor="start">What the GPU does over time. A simplified picture, not drawn to scale.</text>
+</svg>

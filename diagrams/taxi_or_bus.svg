@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 255" width="760" height="255" role="img" aria-label="One at a time is a taxi: everyone else waits. Batching is a bus: the same trip carries them all." font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a8a8a"/></marker></defs>
+<rect width="760" height="255" rx="8" fill="#ffffff"/>
+<text x="30" y="30" font-size="14" fill="#191919" text-anchor="start" font-weight="600">One at a time: a taxi</text>
+<path d="M30 160H345" fill="none" stroke="#191919" stroke-width="2"/>
+<rect x="50" y="122" width="104" height="27" rx="8" fill="#f47230"/>
+<rect x="70" y="96" width="62" height="36" rx="10" fill="#f47230"/>
+<rect x="78" y="103" width="46" height="20" rx="4" fill="#ffffff"/>
+<g transform="translate(101 123) scale(0.62)" fill="#191919"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<circle cx="76" cy="149" r="11" fill="#191919"/><circle cx="76" cy="149" r="4.4" fill="#ffffff"/>
+<circle cx="128" cy="149" r="11" fill="#191919"/><circle cx="128" cy="149" r="4.4" fill="#ffffff"/>
+<g transform="translate(188 160) scale(1)" fill="#8a8a8a"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<g transform="translate(211 160) scale(1)" fill="#8a8a8a"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<g transform="translate(234 160) scale(1)" fill="#8a8a8a"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<g transform="translate(257 160) scale(1)" fill="#8a8a8a"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<g transform="translate(280 160) scale(1)" fill="#8a8a8a"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<g transform="translate(303 160) scale(1)" fill="#8a8a8a"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<g transform="translate(326 160) scale(1)" fill="#8a8a8a"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<text x="30" y="190" font-size="13" fill="#5c5c5c" text-anchor="start">1 rides. 7 wait for it to come back.</text>
+<text x="390" y="30" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Batching: a bus</text>
+<path d="M390 160H730" fill="none" stroke="#191919" stroke-width="2"/>
+<rect x="410" y="76" width="290" height="72" rx="10" fill="#00b894"/>
+<rect x="420" y="86" width="27" height="30" rx="3" fill="#ffffff"/>
+<g transform="translate(433.5 116) scale(0.8)" fill="#191919"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<rect x="452" y="86" width="27" height="30" rx="3" fill="#ffffff"/>
+<g transform="translate(465.5 116) scale(0.8)" fill="#191919"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<rect x="484" y="86" width="27" height="30" rx="3" fill="#ffffff"/>
+<g transform="translate(497.5 116) scale(0.8)" fill="#191919"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<rect x="516" y="86" width="27" height="30" rx="3" fill="#ffffff"/>
+<g transform="translate(529.5 116) scale(0.8)" fill="#191919"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<rect x="548" y="86" width="27" height="30" rx="3" fill="#ffffff"/>
+<g transform="translate(561.5 116) scale(0.8)" fill="#191919"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<rect x="580" y="86" width="27" height="30" rx="3" fill="#ffffff"/>
+<g transform="translate(593.5 116) scale(0.8)" fill="#191919"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<rect x="612" y="86" width="27" height="30" rx="3" fill="#ffffff"/>
+<g transform="translate(625.5 116) scale(0.8)" fill="#191919"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<rect x="644" y="86" width="27" height="30" rx="3" fill="#ffffff"/>
+<g transform="translate(657.5 116) scale(0.8)" fill="#191919"><circle cx="0" cy="-25" r="6"/><path d="M-9 0V-9A9 9 0 0 1 9 -9V0z"/></g>
+<circle cx="456" cy="149" r="11" fill="#191919"/><circle cx="456" cy="149" r="4.4" fill="#ffffff"/>
+<circle cx="650" cy="149" r="11" fill="#191919"/><circle cx="650" cy="149" r="4.4" fill="#ffffff"/>
+<text x="390" y="190" font-size="13" fill="#5c5c5c" text-anchor="start">All 8 ride. It’s nearly the same trip.</text>
+<text x="380" y="236" font-size="13" fill="#5c5c5c" text-anchor="middle">The trip is reading the whole model from memory. You pay for it once, however many are on board.</text>
+</svg>
