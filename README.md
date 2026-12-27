@@ -1,8 +1,13 @@
+---
+---
+
 # Inference Speedrun
 
 Learn how LLM inference works by running a complete Qwen3 engine on your Mac and tracing how it generates one token at a time. See what each layer does, measure where the time goes, then use what you learn to tune, serve, or extend the engine.
 
 This hands-on course is for developers who can read Python and have an Apple silicon Mac. It assumes no machine learning background.
+
+[Start here on the course site](https://subashram.github.io/inference-speedrun/start-here/)
 
 ## Where to start
 
