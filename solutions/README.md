@@ -1,3 +1,6 @@
+---
+---
+
 # Solutions
 
 **Spoilers.** Have a go at each step in [Tune 2](../tune/2-the-kv-cache.md), [3](../tune/3-smaller-numbers.md) and [4](../tune/4-closing-the-gap.md) before you look.

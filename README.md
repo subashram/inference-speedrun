@@ -1,3 +1,6 @@
+---
+---
+
 # Inference Speedrun
 
 Learn how LLM inference works by running a complete Qwen3 engine on your Mac and tracing how it generates one token at a time. See what each layer does, measure where the time goes, then use what you learn to tune, serve, or extend the engine.
