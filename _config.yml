@@ -3,9 +3,7 @@ description: Hands-on LLM inference with Qwen3 on Apple silicon
 url: https://subashram.github.io
 baseurl: /inference-speedrun
 repository: subashram/inference-speedrun
-markdown: kramdown
-kramdown:
-  input: GFM
+markdown: GFM
 readme_index:
   enabled: false
 defaults:
