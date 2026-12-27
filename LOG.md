@@ -7,10 +7,12 @@
 | Attempt | Against | Mac | Weights | Predicted | Measured | Clock | Output | Keep? | Why |
 |---|---|---|---|---|---|---|---|---|---|
 | 000_baseline | | Apple M5 Max | random | | | 6.83 s | | | Starting point |
-| 001_last_logits | 000_baseline | Apple M5 Max | random | 1.35x | 1.15x | 5.95 s | PASS | Yes | [Notes](#001_last_logits) |
+| 001_last_logits | 000_baseline | Apple M5 Max | random | 1.35x | 1.15x | 5.95 s | PASS | Yes | [Notes](#last-logits-notes) |
 | 001_last_logits | 000_baseline | Apple M5 Max | real | 1.35x | 1.14x | 5.94 s | PASS | Yes | Same as with random weights |
 
 **Target:** mlx-lm with the same 32-bit weights takes 0.50 s, 12x faster than 001.
+
+<a id="last-logits-notes"></a>
 
 ## 001_last_logits
 
