@@ -1,0 +1,23 @@
+title: Inference Speedrun
+description: Hands-on LLM inference with Qwen3 on Apple silicon
+url: https://subashram.github.io
+baseurl: /inference-speedrun
+repository: subashram/inference-speedrun
+markdown: kramdown
+kramdown:
+  input: GFM
+readme_index:
+  enabled: false
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: course
+exclude:
+  - drafts/
+  - models/
+  - tests/
+  - .venv/
+  - uv.lock
+  - pyproject.toml
