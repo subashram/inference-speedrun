@@ -1,0 +1,79 @@
+{
+  "mlx_lm_commit": "bd0c171d51c5791b9640688ae23b915cf3fdf4b5",
+  "cache_gib": 8,
+  "cold_16000_words_x8": {
+    "output_tokens_per_second": 17.556363183383397,
+    "requests": [
+      {
+        "first_text_s": 13.584342916030437,
+        "prompt_tokens": 16030,
+        "cached_tokens": 0,
+        "completion_tokens": 32
+      },
+      {
+        "first_text_s": 13.583561665960588,
+        "prompt_tokens": 16030,
+        "cached_tokens": 0,
+        "completion_tokens": 32
+      },
+      {
+        "first_text_s": 13.584277000045404,
+        "prompt_tokens": 16030,
+        "cached_tokens": 0,
+        "completion_tokens": 32
+      },
+      {
+        "first_text_s": 13.583951833075844,
+        "prompt_tokens": 16030,
+        "cached_tokens": 0,
+        "completion_tokens": 32
+      },
+      {
+        "first_text_s": 13.583132875035517,
+        "prompt_tokens": 16030,
+        "cached_tokens": 0,
+        "completion_tokens": 32
+      },
+      {
+        "first_text_s": 13.5838230419904,
+        "prompt_tokens": 16030,
+        "cached_tokens": 0,
+        "completion_tokens": 32
+      },
+      {
+        "first_text_s": 13.583364333957434,
+        "prompt_tokens": 16030,
+        "cached_tokens": 0,
+        "completion_tokens": 32
+      },
+      {
+        "first_text_s": 13.584753125091083,
+        "prompt_tokens": 16030,
+        "cached_tokens": 0,
+        "completion_tokens": 32
+      }
+    ]
+  },
+  "post_burst_memory": {
+    "now": {
+      "in_use": 30.789550128,
+      "spare": 0.026218874,
+      "saved": 8,
+      "saved_gb": 14.736949248
+    },
+    "fullest": {
+      "in_use": 30.808852516,
+      "spare": 0.006916486,
+      "saved": 8,
+      "saved_gb": 14.706671616
+    }
+  },
+  "patched_benchmark": {
+    "requests_with_usage": 4,
+    "prompt_tokens": 16068,
+    "cached_tokens": 16022,
+    "cached_prompt_fraction": 0.9971371670400797,
+    "time_to_first_text_p50": 0.21315985458204523,
+    "time_to_first_text_p95": 0.22777951251482592
+  }
+}

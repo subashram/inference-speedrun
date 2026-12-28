@@ -1,0 +1,260 @@
+diff --git a/benchmarks/server_benchmark.py b/benchmarks/server_benchmark.py
+index 526c80b..be138af 100644
+--- a/benchmarks/server_benchmark.py
++++ b/benchmarks/server_benchmark.py
+@@ -120,13 +120,15 @@ async def make_request(
+     model: str,
+     prompt: str,
+     max_tokens: int,
+-) -> Tuple[bool, float, list]:
++    report_prompt_cache: bool = False,
++) -> Tuple[bool, float, list, dict]:
+     """
+     Make a single streaming API request and return
+ 
+         - whether the request succeeded
+         - the request start time
+         - the time of every generated token
++        - prompt-cache metrics when requested
+     """
+     payload = {
+         "model": model,
+@@ -134,17 +136,21 @@ async def make_request(
+         "max_tokens": max_tokens,
+         "stream": True,
+     }
++    if report_prompt_cache:
++        payload["stream_options"] = {"include_usage": True}
+     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
+ 
+     start_time = time.perf_counter()
+     tokens = []
++    first_text = None
++    usage = {}
+ 
+     try:
+         async with session.post(url, json=payload, headers=headers) as response:
+             if response.status != 200:
+                 error_body = await response.text()
+                 print(f"Error {response.status}: {error_body}")
+-                return (False, 0, [])
++                return (False, 0, [], {})
+ 
+             # Process streaming response
+             async for chunk in response.content:
+@@ -157,17 +163,34 @@ async def make_request(
+ 
+                         try:
+                             data = json.loads(data_str)
++                            if report_prompt_cache and data.get("usage"):
++                                usage = data["usage"]
+                             if choices := data.get("choices", False):
++                                content = (choices[0].get("delta") or {}).get("content")
++                                if (
++                                    report_prompt_cache
++                                    and first_text is None
++                                    and content
++                                ):
++                                    first_text = time.perf_counter() - start_time
+                                 if choices[0].get("finish_reason") != "length":
+                                     tokens.append(time.perf_counter())
+                         except json.JSONDecodeError:
+                             continue
+ 
+-            return (bool(tokens), start_time, tokens)
++            cache_metrics = {}
++            if report_prompt_cache:
++                details = usage.get("prompt_tokens_details") or {}
++                cache_metrics = {
++                    "prompt_tokens": usage.get("prompt_tokens"),
++                    "cached_tokens": details.get("cached_tokens"),
++                    "time_to_first_text": first_text,
++                }
++            return (bool(tokens), start_time, tokens, cache_metrics)
+ 
+     except Exception as e:
+         print(f"Request failed: {str(e)}")
+-        return (False, 0, [])
++        return (False, 0, [], {})
+ 
+ 
+ async def run_benchmark(
+@@ -178,6 +201,7 @@ async def run_benchmark(
+     concurrency: int,
+     total_requests: int,
+     prompts: List[str],
++    report_prompt_cache: bool = False,
+ ) -> Dict[str, Any]:
+     prompt_cycle = cycle(prompts)
+     semaphore = asyncio.Semaphore(concurrency)
+@@ -188,7 +212,7 @@ async def run_benchmark(
+         async with semaphore:
+             prompt = next(prompt_cycle)
+             result = await make_request(
+-                session, url, api_key, model, prompt, max_tokens
++                session, url, api_key, model, prompt, max_tokens, report_prompt_cache
+             )
+             bar.update(1)
+             return result
+@@ -230,7 +254,7 @@ async def run_benchmark(
+     }
+ 
+     # Per-request metrics
+-    for i, (_, start, tokens) in enumerate(successful_requests):
++    for i, (_, start, tokens, cache_metrics) in enumerate(successful_requests):
+         metrics["per_request"].append(
+             {
+                 "request_id": i + 1,
+@@ -238,6 +262,7 @@ async def run_benchmark(
+                 "total_time": tokens[-1] - start,
+                 "tokens_received": len(tokens),
+                 "tokens_per_sec": median(tokens_per_second(tokens)[1]),
++                **cache_metrics,
+             }
+         )
+ 
+@@ -259,6 +284,31 @@ async def run_benchmark(
+             "p95": percentile(tps_values, 95) if tps_values else 0,
+         },
+     }
++    if report_prompt_cache:
++        reported = [
++            row
++            for row in metrics["per_request"]
++            if row["prompt_tokens"] and row["cached_tokens"] is not None
++        ]
++        prompt_tokens = sum(row["prompt_tokens"] for row in reported)
++        cached_tokens = sum(row["cached_tokens"] for row in reported)
++        first_text = [
++            row["time_to_first_text"]
++            for row in metrics["per_request"]
++            if row["time_to_first_text"] is not None
++        ]
++        metrics["aggregate_metrics"]["prompt_cache"] = {
++            "requests_with_usage": len(reported),
++            "prompt_tokens": prompt_tokens,
++            "cached_tokens": cached_tokens,
++            "cached_prompt_fraction": (
++                cached_tokens / prompt_tokens if prompt_tokens else None
++            ),
++            "time_to_first_text_p50": median(first_text) if first_text else None,
++            "time_to_first_text_p95": (
++                percentile(first_text, 95) if first_text else None
++            ),
++        }
+ 
+     return metrics
+ 
+@@ -282,6 +332,11 @@ def main():
+         "--total-requests", type=int, default=10, help="Total requests to make"
+     )
+     parser.add_argument("--prompt-file", help="File containing prompts (one per line)")
++    parser.add_argument(
++        "--report-prompt-cache",
++        action="store_true",
++        help="Request streaming usage and report prompt-cache reuse and first-text latency",
++    )
+     parser.add_argument("--output", help="Output file for results (JSON format)")
+ 
+     args = parser.parse_args()
+@@ -308,6 +363,7 @@ def main():
+             concurrency=args.concurrency,
+             total_requests=args.total_requests,
+             prompts=prompts,
++            report_prompt_cache=args.report_prompt_cache,
+         )
+     )
+ 
+@@ -318,6 +374,15 @@ def main():
+     )
+     print(f"Total tokens generated: {results['total_tokens']}")
+     print(f"Aggregate tokens/sec: {results['aggregate_tokens_per_sec']:.2f}")
++    if args.report_prompt_cache:
++        cache = results["aggregate_metrics"]["prompt_cache"]
++        if cache["requests_with_usage"]:
++            print(
++                f"Prompt cache: {cache['cached_tokens']}/{cache['prompt_tokens']} tokens "
++                f"reused across {cache['requests_with_usage']} requests with usage"
++            )
++        else:
++            print("Prompt cache: the server did not report usage")
+ 
+     # Print summary
+     if results["successful_requests"] > 0:
+diff --git a/benchmarks/test_server_benchmark.py b/benchmarks/test_server_benchmark.py
+new file mode 100644
+index 0000000..02a3e16
+--- /dev/null
++++ b/benchmarks/test_server_benchmark.py
+@@ -0,0 +1,71 @@
++# Copyright © 2026 MLX Contributors
++
++import json
++import unittest
++
++from aiohttp import web
++from aiohttp.test_utils import TestServer
++from server_benchmark import run_benchmark
++
++
++class PromptCacheMetricsTests(unittest.IsolatedAsyncioTestCase):
++    async def run_with_usage(self, usage, report_prompt_cache=True):
++        async def completion(request):
++            payload = await request.json()
++            expected = {"include_usage": True} if report_prompt_cache else None
++            self.assertEqual(payload.get("stream_options"), expected)
++            response = web.StreamResponse(headers={"Content-Type": "text/event-stream"})
++            await response.prepare(request)
++            for event in [
++                {"choices": [{"delta": {"role": "assistant"}}]},
++                {"choices": [{"delta": {"content": "Hello"}}]},
++                {"choices": [], "usage": usage},
++            ]:
++                await response.write(f"data: {json.dumps(event)}\n\n".encode())
++            await response.write(b"data: [DONE]\n\n")
++            return response
++
++        app = web.Application()
++        app.router.add_post("/completions", completion)
++        options = {"report_prompt_cache": True} if report_prompt_cache else {}
++        async with TestServer(app) as server:
++            return await run_benchmark(
++                str(server.make_url("/completions")),
++                "",
++                "model",
++                8,
++                1,
++                1,
++                ["prompt"],
++                **options,
++            )
++
++    async def test_reports_token_reuse_and_first_text(self):
++        result = await self.run_with_usage(
++            {"prompt_tokens": 100, "prompt_tokens_details": {"cached_tokens": 80}}
++        )
++        row = result["per_request"][0]
++        self.assertEqual(row["cached_tokens"], 80)
++        self.assertGreaterEqual(row["time_to_first_text"], row["time_to_first_token"])
++        summary = result["aggregate_metrics"]["prompt_cache"]
++        self.assertEqual(summary["requests_with_usage"], 1)
++        self.assertEqual(summary["cached_prompt_fraction"], 0.8)
++
++    async def test_distinguishes_misses_from_unreported_usage(self):
++        miss = await self.run_with_usage(
++            {"prompt_tokens": 100, "prompt_tokens_details": {"cached_tokens": 0}}
++        )
++        missing = await self.run_with_usage({"prompt_tokens": 100})
++        self.assertEqual(miss["per_request"][0]["cached_tokens"], 0)
++        self.assertIsNone(missing["per_request"][0]["cached_tokens"])
++        self.assertEqual(
++            miss["aggregate_metrics"]["prompt_cache"]["cached_prompt_fraction"], 0
++        )
++        self.assertIsNone(
++            missing["aggregate_metrics"]["prompt_cache"]["cached_prompt_fraction"]
++        )
++
++    async def test_default_keeps_the_existing_metrics(self):
++        result = await self.run_with_usage(None, report_prompt_cache=False)
++        self.assertNotIn("cached_tokens", result["per_request"][0])
++        self.assertNotIn("prompt_cache", result["aggregate_metrics"])
